@@ -1,0 +1,186 @@
+- generic [ref=f6e2]:
+  - generic [ref=f6e3]:
+    - generic [ref=f6e4]:
+      - link [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - img "Tricentis Demo Web Shop" [ref=f6e7]
+      - list [ref=f6e10]:
+        - listitem [ref=f6e11]:
+          - link "athmakuri.sreddy@gmail.com" [ref=f6e12] [cursor=pointer]:
+            - /url: /customer/info
+        - listitem [ref=f6e13]:
+          - link "Log out" [ref=f6e14] [cursor=pointer]:
+            - /url: /logout
+        - listitem [ref=f6e15]:
+          - link "Shopping cart (0)" [ref=f6e16] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=f6e17]: Shopping cart
+            - generic [ref=f6e18]: (0)
+        - listitem [ref=f6e19]:
+          - link "Wishlist (0)" [ref=f6e20] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=f6e21]: Wishlist
+            - generic [ref=f6e22]: (0)
+      - generic [ref=f6e24]:
+        - status [ref=f6e25]
+        - textbox [ref=f6e26]: Search store
+        - button "Search" [ref=f6e27] [cursor=pointer]
+    - list [ref=f6e29]:
+      - listitem [ref=f6e30]:
+        - link "Books" [ref=f6e31] [cursor=pointer]:
+          - /url: /books
+      - listitem [ref=f6e32]:
+        - link "Computers" [ref=f6e33] [cursor=pointer]:
+          - /url: /computers
+      - listitem [ref=f6e34]:
+        - link "Electronics" [ref=f6e35] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=f6e36]:
+        - link "Apparel & Shoes" [ref=f6e37] [cursor=pointer]:
+          - /url: /apparel-shoes
+      - listitem [ref=f6e38]:
+        - link "Digital downloads" [ref=f6e39] [cursor=pointer]:
+          - /url: /digital-downloads
+      - listitem [ref=f6e40]:
+        - link "Jewelry" [ref=f6e41] [cursor=pointer]:
+          - /url: /jewelry
+      - listitem [ref=f6e42]:
+        - link "Gift Cards" [ref=f6e43] [cursor=pointer]:
+          - /url: /gift-cards
+    - generic:
+      - generic [ref=f6e45]:
+        - strong [ref=f6e47]: My account
+        - list [ref=f6e49]:
+          - listitem [ref=f6e50]:
+            - link "Customer info" [ref=f6e51] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=f6e52]:
+            - link "Addresses" [ref=f6e53] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=f6e54]:
+            - link "Orders" [ref=f6e55] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=f6e56]:
+            - link "Downloadable products" [ref=f6e57] [cursor=pointer]:
+              - /url: /customer/downloadableproducts
+          - listitem [ref=f6e58]:
+            - link "Back in stock subscriptions" [ref=f6e59] [cursor=pointer]:
+              - /url: /customer/backinstocksubscriptions
+          - listitem [ref=f6e60]:
+            - link "Reward points" [ref=f6e61] [cursor=pointer]:
+              - /url: /customer/rewardpoints
+          - listitem [ref=f6e62]:
+            - link "Change password" [ref=f6e63] [cursor=pointer]:
+              - /url: /customer/changepassword
+      - generic [ref=f6e65]:
+        - heading "My account - Customer info" [level=1] [ref=f6e67]
+        - generic [ref=f6e69]:
+          - generic [ref=f6e70]:
+            - strong [ref=f6e72]: Your Personal Details
+            - generic [ref=f6e73]:
+              - generic [ref=f6e74]:
+                - generic [ref=f6e75]: "Gender:"
+                - generic [ref=f6e76]:
+                  - radio "Male" [checked] [ref=f6e77]
+                  - text: Male
+                - generic [ref=f6e78]:
+                  - radio "Female" [ref=f6e79]
+                  - text: Female
+              - generic [ref=f6e80]:
+                - generic [ref=f6e81]: "First name:"
+                - textbox "First name:" [ref=f6e82]: Sudhakara Reddy
+                - text: "*"
+              - generic [ref=f6e83]:
+                - generic [ref=f6e84]: "Last name:"
+                - textbox "Last name:" [ref=f6e85]: Athmakuri
+                - text: "*"
+              - generic [ref=f6e86]:
+                - generic [ref=f6e87]: "Email:"
+                - textbox "Email:" [ref=f6e88]: athmakuri.sreddy@gmail.com
+                - text: "*"
+          - button "Save" [ref=f6e90] [cursor=pointer]
+  - generic [ref=f6e91]:
+    - generic [ref=f6e92]:
+      - generic [ref=f6e93]:
+        - heading "Information" [level=3] [ref=f6e94]
+        - list [ref=f6e95]:
+          - listitem [ref=f6e96]:
+            - link "Sitemap" [ref=f6e97] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=f6e98]:
+            - link "Shipping & Returns" [ref=f6e99] [cursor=pointer]:
+              - /url: /shipping-returns
+          - listitem [ref=f6e100]:
+            - link "Privacy Notice" [ref=f6e101] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=f6e102]:
+            - link "Conditions of Use" [ref=f6e103] [cursor=pointer]:
+              - /url: /conditions-of-use
+          - listitem [ref=f6e104]:
+            - link "About us" [ref=f6e105] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=f6e106]:
+            - link "Contact us" [ref=f6e107] [cursor=pointer]:
+              - /url: /contactus
+      - generic [ref=f6e108]:
+        - heading "Customer service" [level=3] [ref=f6e109]
+        - list [ref=f6e110]:
+          - listitem [ref=f6e111]:
+            - link "Search" [ref=f6e112] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=f6e113]:
+            - link "News" [ref=f6e114] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=f6e115]:
+            - link "Blog" [ref=f6e116] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=f6e117]:
+            - link "Recently viewed products" [ref=f6e118] [cursor=pointer]:
+              - /url: /recentlyviewedproducts
+          - listitem [ref=f6e119]:
+            - link "Compare products list" [ref=f6e120] [cursor=pointer]:
+              - /url: /compareproducts
+          - listitem [ref=f6e121]:
+            - link "New products" [ref=f6e122] [cursor=pointer]:
+              - /url: /newproducts
+      - generic [ref=f6e123]:
+        - heading "My account" [level=3] [ref=f6e124]
+        - list [ref=f6e125]:
+          - listitem [ref=f6e126]:
+            - link "My account" [ref=f6e127] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=f6e128]:
+            - link "Orders" [ref=f6e129] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=f6e130]:
+            - link "Addresses" [ref=f6e131] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=f6e132]:
+            - link "Shopping cart" [ref=f6e133] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=f6e134]:
+            - link "Wishlist" [ref=f6e135] [cursor=pointer]:
+              - /url: /wishlist
+      - generic [ref=f6e136]:
+        - heading "Follow us" [level=3] [ref=f6e137]
+        - list [ref=f6e138]:
+          - listitem [ref=f6e139]:
+            - link "Facebook" [ref=f6e140] [cursor=pointer]:
+              - /url: http://www.facebook.com/nopCommerce
+          - listitem [ref=f6e141]:
+            - link "Twitter" [ref=f6e142] [cursor=pointer]:
+              - /url: https://twitter.com/nopCommerce
+          - listitem [ref=f6e143]:
+            - link "RSS" [ref=f6e144] [cursor=pointer]:
+              - /url: /news/rss/1
+          - listitem [ref=f6e145]:
+            - link "YouTube" [ref=f6e146] [cursor=pointer]:
+              - /url: http://www.youtube.com/user/nopCommerce
+          - listitem [ref=f6e147]:
+            - link "Google+" [ref=f6e148] [cursor=pointer]:
+              - /url: https://plus.google.com/+nopcommerce
+    - generic [ref=f6e149]:
+      - text: Powered by
+      - link "nopCommerce" [ref=f6e150] [cursor=pointer]:
+        - /url: http://www.nopcommerce.com/
+    - generic [ref=f6e151]: Copyright © 2026 Tricentis Demo Web Shop. All rights reserved.
